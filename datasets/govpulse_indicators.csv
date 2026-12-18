@@ -99,10 +99,10 @@ india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,1966.255
 india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,2041.429
 india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,1907.043
 india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,2239.614
-india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,2279.981
-india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,2434.448
-india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,2591.992
-india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,2702.48
+india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,2285.165
+india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,2441.955
+india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,2591.276
+india,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,2670.302
 india,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2000,55.004
 india,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2001,59.018
 india,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2002,62.553
@@ -144,10 +144,10 @@ india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2018,-2.427
 india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2019,-1.05
 india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2020,1.224
 india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,-1.055
-india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,-2.432
-india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,-0.913
-india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,-0.851
-india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-0.511
+india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,-2.427
+india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,-0.91
+india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,-0.852
+india,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-0.517
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2000,25.677
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,29.908
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,30.251
@@ -170,10 +170,10 @@ india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,32
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,30.096
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,28.922
 india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,32.116
-india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,34.412
-india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,34.505
-india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,34.346
-india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,34.603
+india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,34.335
+india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,34.411
+india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,34.433
+india,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,34.912
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,21.611
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,21.619
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,19.535
@@ -196,10 +196,10 @@ india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,16.032
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,16.756
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,18.669
 india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,17.373
-india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,18.211
-india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,17.657
-india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,17.574
-india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,16.234
+india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,18.125
+india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,17.561
+india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,17.538
+india,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,16.544
 india,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2000,72.353
 india,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2001,72.097
 india,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2002,71.824
@@ -1327,7 +1327,8 @@ usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2020,124.509
 usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2021,118.285
 usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2022,112.718
 usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2023,114.74
-usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2024,115.789
+usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2024,116.235
+usa,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2025,117.61
 usa,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2000,-3.78
 usa,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2001,-3.581
 usa,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2002,-4.072
@@ -1379,28 +1380,31 @@ usa,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,21.4
 usa,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,22.027
 usa,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,21.57
 usa,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,21.533
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,1.151
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,1.129
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,0.974
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2003,1.121
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2004,1.265
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2005,1.151
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2006,1.009
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2007,1.075
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2008,1.053
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2009,0.96
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2010,1.029
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2011,1.201
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2012,1.149
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,1.318
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,1.168
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,1.029
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.937
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.94
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.898
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.833
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.935
-usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.943
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,1.157
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,1.138
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,0.981
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2003,1.127
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2004,1.271
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2005,1.156
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2006,1.015
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2007,1.08
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2008,1.057
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2009,0.962
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2010,1.035
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2011,1.205
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2012,1.154
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,1.327
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,1.181
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,1.043
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.949
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.951
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.915
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.858
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.948
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,1.042
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,1.177
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,1.005
+usa,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.941
 usa,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2000,20.926
 usa,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2001,20.691
 usa,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2002,20.454
@@ -2547,6 +2551,7 @@ china,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,42
 china,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,42.355
 china,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,41.13
 china,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,40.482
+china,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,38.934
 china,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,14.527
 china,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,13.822
 china,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,13.129
@@ -3648,135 +3653,136 @@ uk,SL.UEM.TOTL.ZS,Unemployment,overview,% labour force,2022,3.768
 uk,SL.UEM.TOTL.ZS,Unemployment,overview,% labour force,2023,4.025
 uk,SL.UEM.TOTL.ZS,Unemployment,overview,% labour force,2024,4.361
 uk,SL.UEM.TOTL.ZS,Unemployment,overview,% labour force,2025,4.746
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2000,28383.876
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2001,28013.873
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2002,30158.702
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2003,34556.773
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2004,40504.412
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2005,42240.246
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2006,44695.161
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2007,50629.08
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2008,47652.403
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2009,39009.372
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2010,39778.322
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,42295.927
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,42688.326
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,43607.664
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,47746.981
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,45256.04
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,41258.537
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,40918.052
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,43704.316
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,43160.684
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,40815.126
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,47695.649
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,47034.78
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,49919.69
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,53341.313
-uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,57601.962
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2000,87.284
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2001,84.042
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2002,86.169
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2003,86.407
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2004,90.205
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2005,91.864
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2006,91.788
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2007,93.374
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2008,104.84
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2009,122.887
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2010,130.497
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2011,143.126
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2012,146.371
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2013,141.033
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2014,149.584
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2015,147.063
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2016,155.582
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2017,160.141
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2018,156.767
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2019,158.973
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2020,194.683
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2021,183.805
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2022,138.216
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2023,136.142
-uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2024,130.736
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2000,-1.803
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2001,-1.759
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2002,-1.968
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2003,-1.822
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2004,-2.284
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2005,-1.975
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2006,-3.109
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2007,-3.716
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2008,-3.866
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2009,-3.019
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2010,-2.759
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2011,-1.624
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2012,-3.133
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2013,-4.631
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2014,-4.978
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2015,-4.917
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2016,-5.463
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2017,-3.473
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2018,-3.887
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2019,-2.662
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2020,-2.929
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,-0.753
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,-2.067
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,-3.577
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,-2.951
-uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-3.133
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2000,18.947
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,18.796
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,18.699
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2003,18.322
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2004,18.101
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2005,18.413
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2006,18.91
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2007,19.175
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2008,18.289
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2009,15.987
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2010,16.618
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,16.492
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,16.515
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,17.17
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,18.432
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,18.476
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,18.596
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,19.132
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,18.876
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,19.029
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,18.281
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,18.899
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,18.347
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,18.459
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,19.168
-uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,19.688
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,0.805
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,0.758
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,0.9
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2003,0.831
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2004,0.741
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2005,0.547
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2006,0.575
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2007,0.553
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2008,0.67
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2009,0.681
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2010,0.566
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2011,0.704
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2012,0.625
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,0.641
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,0.738
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,0.634
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.59
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.606
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.563
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.577
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.684
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.698
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,0.681
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,0.648
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.64
-uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,0.64
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2000,28271.035
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2001,27900.142
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2002,30033.007
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2003,34417.04
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2004,40344.06
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2005,42071.165
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2006,44519.293
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2007,50454.979
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2008,47520.618
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2009,38944.231
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2010,39765.152
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,42311.909
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,42725.369
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,43693.267
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,47796.687
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,45277.26
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,41274.549
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,41019.273
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,43836.06
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,43361.3
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,40949.766
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,47905.003
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,47213.519
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,50178.741
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,53590.472
+uk,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,57679.196
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2000,87.633
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2001,84.384
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2002,86.529
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2003,86.758
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2004,90.563
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2005,92.233
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2006,92.151
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2007,93.696
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2008,105.131
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2009,123.093
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2010,130.541
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2011,143.072
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2012,146.244
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2013,140.757
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2014,149.445
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2015,146.997
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2016,155.52
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2017,159.823
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2018,156.386
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2019,158.236
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2020,193.905
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2021,182.873
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2022,137.565
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2023,135.318
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2024,129.836
+uk,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2025,131.59
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2000,-1.842
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2001,-1.791
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2002,-2.003
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2003,-1.85
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2004,-2.32
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2005,-1.99
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2006,-3.122
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2007,-3.641
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2008,-3.684
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2009,-2.819
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2010,-2.501
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2011,-1.362
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2012,-2.834
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2013,-4.257
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2014,-4.581
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2015,-4.658
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2016,-5.155
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2017,-3.302
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2018,-3.513
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2019,-2.332
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2020,-2.846
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,-0.833
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,-2.171
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,-2.548
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,-2.9
+uk,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-3.022
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2000,19.007
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,18.855
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,18.746
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2003,18.376
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2004,18.155
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2005,18.463
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2006,18.966
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2007,19.205
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2008,18.284
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2009,16.015
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2010,16.712
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,16.578
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,16.611
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,17.364
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,18.613
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,18.69
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,18.88
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,19.37
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,19.035
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,19.217
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,18.542
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,19.16
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,18.629
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,18.524
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,19.144
+uk,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,19.571
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,0.806
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,0.76
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,0.903
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2003,0.835
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2004,0.744
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2005,0.549
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2006,0.577
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2007,0.552
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2008,0.669
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2009,0.68
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2010,0.561
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2011,0.694
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2012,0.615
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,0.631
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,0.728
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,0.622
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.583
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.596
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.55
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.561
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.67
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.686
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,0.657
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,0.623
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.644
+uk,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,0.639
 uk,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2000,20.176
 uk,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2001,20.016
 uk,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2002,19.885
@@ -4851,21 +4857,21 @@ germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2007,42350.922
 germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2008,46379.165
 germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2009,42471.887
 germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2010,42396.967
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,47630.976
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,44718.016
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,47206.835
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,48959.599
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,41929.755
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,42948.938
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,45553.934
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,48916.169
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,47656.2
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,47394.873
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,52349.246
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,50506.518
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,54776.767
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,56103.732
-germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,60496.435
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,47636.178
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,44740.381
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,47256.241
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,49025.218
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,42027.006
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,43078.785
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,45728.19
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,49151.916
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,47930.366
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,47765.026
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,52786.397
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,50775.421
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,55239.2
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,56855.027
+germany,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,61283.111
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2000,-1.767
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2001,-0.448
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2002,1.715
@@ -4877,21 +4883,21 @@ germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2007,6.515
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2008,5.408
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2009,5.66
 germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2010,5.588
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2011,6.092
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2012,7.02
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2013,6.557
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2014,7.194
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2015,8.097
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2016,8.902
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2017,8.079
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2018,8.438
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2019,7.875
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2020,6.348
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,6.92
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,4.114
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,5.503
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,5.894
-germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,4.447
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2011,6.091
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2012,7.016
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2013,6.55
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2014,7.184
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2015,8.078
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2016,8.876
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2017,8.048
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2018,8.397
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2019,7.83
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2020,6.299
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,6.863
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,4.092
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,5.457
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,5.816
+germany,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,4.389
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2000,23.964
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,22.765
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,20.152
@@ -4903,21 +4909,21 @@ germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2007,
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2008,20.887
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2009,18.006
 germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2010,19.531
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,21.267
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,19.472
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,19.788
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,20.139
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,19.498
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,19.712
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,20.691
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,21.65
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,21.381
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,21.729
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,22.673
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,23.276
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,21.994
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,21.499
-germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,21.931
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,21.264
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,19.465
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,19.776
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,20.1
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,19.47
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,19.642
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,20.596
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,21.509
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,21.214
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,21.542
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,22.435
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,22.991
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,21.78
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,20.897
+germany,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,21.358
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,0.996
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,1.083
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,0.901
@@ -4931,19 +4937,19 @@ germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2009,0.67
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2010,0.776
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2011,0.925
 germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2012,0.911
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,0.927
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,0.916
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,0.709
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.731
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.86
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.742
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.833
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.729
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.754
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,0.995
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,0.929
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.914
-germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,0.871
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2013,0.926
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2014,0.914
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2015,0.707
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2016,0.728
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2017,0.857
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2018,0.739
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2019,0.828
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.723
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.748
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,0.982
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,0.915
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.88
+germany,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,0.86
 germany,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2000,19.906
 germany,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2001,19.893
 germany,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2002,19.879
@@ -7238,6 +7244,7 @@ brazil,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2021,85.012
 brazil,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2022,79.102
 brazil,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2023,83.032
 brazil,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2024,81.855
+brazil,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2025,90.705
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2000,-4.048
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2001,-4.445
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2002,-1.845
@@ -7263,7 +7270,7 @@ brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2021,-2.358
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2022,-2.15
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,-1.231
 brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,-2.988
-brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-2.926
+brazil,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,-2.956
 brazil,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2000,18.903
 brazil,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,18.742
 brazil,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,17.449
@@ -10670,24 +10677,26 @@ uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2006,44342.603
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2007,45854.735
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2008,50054.17
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2009,37803.066
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2010,44795.285
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,51921.889
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,53141.625
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,53247.228
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,52725.231
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,44910.346
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,42721.114
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,43733.624
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,47135.348
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2010,44795.284
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2011,51921.89
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2012,53141.626
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2013,53247.226
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2014,52725.23
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2015,44910.347
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2016,42721.113
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2017,43733.625
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2018,47135.347
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2019,45938.608
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2020,37991.738
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,44118.494
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,50759.759
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2021,44118.493
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2022,50759.758
 uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2023,49850.695
-uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,50273.513
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2024,52879.848
+uae,NY.GDP.PCAP.CD,GDP per capita,overview,US$,2025,53364.928
 uae,GC.DOD.TOTL.GD.ZS,Central govt debt,overview,% GDP,2013,1.803
 uae,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2023,13.929
-uae,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,15.726
+uae,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2024,14.951
+uae,BN.CAB.XOKA.GD.ZS,Current account,overview,% GDP,2025,13.305
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2001,22.503
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2002,22.546
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2003,22.13
@@ -10697,20 +10706,22 @@ uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2006,19.2
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2007,25.199
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2008,25.098
 uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2009,31.634
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2010,28.919
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,24.774
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,23.421
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,21.141
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,22.122
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,21.643
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,20.929
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,20.604
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,21.161
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,23.185
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,22.827
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,25.383
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,26.058
-uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,26.639
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2010,31.291
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2011,28.896
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2012,23.81
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2013,24.216
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2014,25.387
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2015,23.255
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2016,23.49
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2017,21.253
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2018,19.753
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2019,20.199
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2020,16.383
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2021,17.113
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2022,18.493
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2023,21.007
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2024,22.512
+uae,NE.GDI.TOTL.ZS,Investment (gross capital formation),overview,% GDP,2025,23.976
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2000,2.263
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2001,2.238
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2002,2.203
@@ -10735,7 +10746,8 @@ uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2020,0.963
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2021,0.89
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2022,0.741
 uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2023,0.764
-uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.769
+uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2024,0.707
+uae,NV.AGR.TOTL.ZS,Agriculture value added,agriculture,% GDP,2025,0.695
 uae,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2000,20.713
 uae,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2001,20.253
 uae,SP.RUR.TOTL.ZS,Rural population,agriculture,% population,2002,19.729
