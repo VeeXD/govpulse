@@ -428,10 +428,10 @@ india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2018,38.898
 india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2019,38.738
 india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2020,40.787
 india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2021,36.892
-india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,38.186
-india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,40.894
-india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2024,41.608
-india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2025,44.031
+india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,38.099
+india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,40.768
+india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2024,41.619
+india,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2025,44.044
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2000,48.175
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2001,30.647
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2002,33.438
@@ -454,10 +454,10 @@ india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2018,153.16
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2019,76.27
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2020,95.425
 india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,112.021
-india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,104.229
-india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2023,123.972
-india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,136.444
-india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2025,266.921
+india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,103.992
+india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2023,123.591
+india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,136.482
+india,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2025,270.138
 india,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2000,44.942
 india,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2001,47.186
 india,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2002,48.61
@@ -578,10 +578,10 @@ india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,14.882
 india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,13.456
 india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,14.12
 india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,14.377
-india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,13.333
-india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,13.313
-india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,13.139
-india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,13.471
+india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,13.305
+india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,13.274
+india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,13.16
+india,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,13.523
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,27.326
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,26.488
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,27.661
@@ -604,10 +604,10 @@ india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,26.412
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,24.591
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,25.123
 india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,26.467
-india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,25.604
-india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,25.553
-india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,25.172
-india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,25.205
+india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,25.567
+india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,25.476
+india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,25.204
+india,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,25.24
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2000,12.997
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,12.558
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,14.264
@@ -630,10 +630,10 @@ india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,19.928
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,18.664
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,18.682
 india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,21.399
-india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,24.04
-india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,22.355
-india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,22.064
-india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,22.263
+india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,23.986
+india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,22.286
+india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,22.078
+india,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,22.206
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2000,13.904
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2001,13.435
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2002,15.244
@@ -656,10 +656,10 @@ india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,23.689
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,21.241
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,19.076
 india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,24.024
-india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,26.658
-india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,23.968
-india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,23.853
-india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,24.005
+india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,26.597
+india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,23.894
+india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,23.86
+india,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,24.461
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2009,9.569
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2010,7.73
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2011,7.871
@@ -676,6 +676,7 @@ india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,10
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,12.682
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,14.934
 india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,18.572
+india,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,20.414
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,42379000000
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,43361000000
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,49250000000
@@ -701,7 +702,7 @@ india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,395426000000
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,453415000000
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,431559000000
 india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,442886000000
-india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,445278000000
+india,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,445036000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,51523000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,50392000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,56517000000
@@ -727,7 +728,7 @@ india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,573092000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,720441000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,673929000000
 india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,718284000000
-india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,753481000000
+india,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,755326000000
 india,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,36.533
 india,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,31.119
 india,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,31.18
@@ -987,6 +988,7 @@ india,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,81.604
 india,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,80.182
 india,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,80.563
 india,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,79.353
+india,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,84.994
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.005
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,0.008
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2003,0.013
@@ -1011,6 +1013,7 @@ india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,1.949
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,2.352
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,2.745
 india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,3.15
+india,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,4.105
 india,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,30.127
 india,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,45.909
 india,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,47.638
@@ -1059,10 +1062,10 @@ india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,402237303537.54
 india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,381553721136.483
 india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,377702025494.416
 india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,455359411362.824
-india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,433305207840.131
-india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,466070154072.719
-india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,494141553765.715
-india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,532923979711.023
+india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,433387008953.697
+india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,466136598085.381
+india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,494788338427.316
+india,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,528626057191.672
 india,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,14.04
 india,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,13.62
 india,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2002,12.801
@@ -1760,50 +1763,56 @@ usa,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2021,6445.92
 usa,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2022,6512.211
 usa,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2023,6364.898
 usa,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2024,6453.634
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2000,15.115
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2001,13.919
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2002,13.453
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2003,13.317
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2004,13.174
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2005,12.983
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2006,12.991
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2007,12.77
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2008,12.217
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2009,11.699
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2010,11.906
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,11.947
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,11.858
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,11.772
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,11.617
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,11.606
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,11.158
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,11.181
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,11.28
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,10.976
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,10.473
-usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,10.525
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,22.452
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,21.469
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,20.652
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2003,20.739
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2004,20.95
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2005,21.206
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2006,21.587
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2007,21.424
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2008,20.794
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2009,19.268
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2010,19.31
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,19.407
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,19.163
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,19.199
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,19.268
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,18.497
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,17.937
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,18.309
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,18.52
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,18.145
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,17.251
-usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,17.575
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2000,15.071
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2001,13.876
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2002,13.405
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2003,13.271
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2004,13.137
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2005,12.948
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2006,12.959
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2007,12.739
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2008,12.166
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2009,11.639
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2010,11.798
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,11.845
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,11.74
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,11.586
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,11.353
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,11.269
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,10.797
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,10.73
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,10.934
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,10.531
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,10.103
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,10.188
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,10.251
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,10.157
+usa,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,9.883
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,22.407
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,21.426
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,20.605
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2003,20.694
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2004,20.913
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2005,21.171
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2006,21.556
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2007,21.393
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2008,20.743
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2009,19.208
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2010,19.203
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,19.305
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,19.045
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,19.055
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,19.082
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,18.276
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,17.7
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,18.024
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,18.339
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,17.903
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,17.229
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,17.58
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,18.018
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,17.745
+usa,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,17.343
 usa,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2000,10.693
 usa,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,9.703
 usa,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,9.131
@@ -1872,6 +1881,7 @@ usa,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,19.9
 usa,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,20.579
 usa,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,21.846
 usa,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,24.323
+usa,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,26.502
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,781918000000
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,729100000000
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,693103000000
@@ -1897,7 +1907,7 @@ usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,1754300000000
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,2065157000000
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,2018059000000
 usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,2061691000000
-usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,2185220000000
+usa,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,2179891000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,1259300000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,1179180000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,1200230000000
@@ -1923,7 +1933,7 @@ usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,2935314000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,3371751000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,3168237000000
 usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,3358247000000
-usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,3506554000000
+usa,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,3505188000000
 usa,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,11.114
 usa,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,10.687
 usa,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,10.047
@@ -2182,6 +2192,7 @@ usa,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,106.325
 usa,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,108.786
 usa,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,112.411
 usa,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,113.19
+usa,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,114.309
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,2.512
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,4.5
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,6.925
@@ -2207,6 +2218,7 @@ usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,37.007
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,37.489
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,38.094
 usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,38.857
+usa,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,39.106
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,4.14
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,4.557
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,4.358
@@ -2233,28 +2245,31 @@ usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2022,7.414
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2023,7.574
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2024,7.77
 usa,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,8.218
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2000,1549438477000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2001,1472931546000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2002,1470280193000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2003,1525598451000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2004,1609515155000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2005,1692920894000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2006,1794744585000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,1848323547000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,1804393692000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,1693758354000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,1791742513000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,1863738024000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,1927324612000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,1987179289000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,2045615226000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,2123243202000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,2098271549000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,2192925367000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,2330106524000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,2364316202000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,2238531370000
-usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,2497131582000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2000,1544880000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2001,1468360000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2002,1465060000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2003,1520380000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2004,1605030000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2005,1688370000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2006,1790410000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,1843930000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,1796940000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,1685060000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,1775540000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,1847830000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,1908250000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,1955850000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,1998990000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,2061600000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,2030290000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,2104290000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,2258520000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,2268330000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,2159640000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,2417230000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,2670950000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,2824920000000
+usa,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,2895560000000
 usa,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,8.813
 usa,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,7.422
 usa,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2002,9.204
@@ -3066,6 +3081,7 @@ china,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,30
 china,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,27.765
 china,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,26.568
 china,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,26.278
+china,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,26.729
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,249203000000
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,266098000000
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,325596000000
@@ -3091,7 +3107,7 @@ china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,3316022000000
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,3544434000000
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,3379044000000
 china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,3575795000000
-china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,3771842000000
+china,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,3770544000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,225094000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,243553000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,295170000000
@@ -3117,7 +3133,7 @@ china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,2679412000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,2706507000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,2556941000000
 china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,2583218000000
-china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,2582896000000
+china,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,2587779000000
 china,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,9.467
 china,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,7.436
 china,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,6.88
@@ -3349,9 +3365,9 @@ china,IT.NET.USER.ZS,Internet users,it,% population,2019,64.081
 china,IT.NET.USER.ZS,Internet users,it,% population,2020,70.053
 china,IT.NET.USER.ZS,Internet users,it,% population,2021,73.053
 china,IT.NET.USER.ZS,Internet users,it,% population,2022,75.611
-china,IT.NET.USER.ZS,Internet users,it,% population,2023,90.6
+china,IT.NET.USER.ZS,Internet users,it,% population,2023,77.483
 china,IT.NET.USER.ZS,Internet users,it,% population,2024,92
-china,IT.NET.USER.ZS,Internet users,it,% population,2025,91.6
+china,IT.NET.USER.ZS,Internet users,it,% population,2025,91.8
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2000,6.716
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2001,11.325
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2002,16.008
@@ -3377,6 +3393,7 @@ china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,121.492
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,124.195
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,128.247
 china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,131.754
+china,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,132.017
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.002
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.026
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,0.256
@@ -3402,6 +3419,7 @@ china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,37.561
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,41.374
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,44.729
 china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,47.193
+china,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,48.783
 china,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,2.162
 china,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,0.812
 china,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,1.163
@@ -3434,20 +3452,20 @@ china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2006,893126575136.09
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,1149715189236.14
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,1475673942655.09
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,1611942474298.15
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,1924333072319.58
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,1924333072321.06
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,2421387361155.63
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,2690076711732.41
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,2935359967255.02
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,3184217491389.99
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,3202510065357
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,3153128508921.24
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,3460348237641.4
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,3868482846608.59
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,3823422172446.96
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,3836229773009.29
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,4845643957683.2
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,3202510065353.79
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,3153128508922.75
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,3460348237647.32
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,3868482846614.63
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,3823422172451.3
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,3836229773007.84
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,4845643957677
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,4758818184166.08
-china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,4570224990167.98
+china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,4570224990165.16
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,4652746352861.02
 china,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,4822731276479.18
 china,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,16.639
@@ -3999,48 +4017,48 @@ uk,FR.INR.LEND,Lending interest rate,finance,%,2011,0.5
 uk,FR.INR.LEND,Lending interest rate,finance,%,2012,0.5
 uk,FR.INR.LEND,Lending interest rate,finance,%,2013,0.5
 uk,FR.INR.LEND,Lending interest rate,finance,%,2014,0.5
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2000,114.294
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2001,119.337
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2002,124.533
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2003,129.216
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2004,136.667
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2005,142.664
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2006,153.471
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2007,169.583
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2008,190.147
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2009,191.13
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2010,183.763
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2011,169.616
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2012,160.011
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2013,148.906
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2014,134.605
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2015,130.083
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2016,131.48
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2017,132.333
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2018,132.783
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2019,131.443
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2020,145.572
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2021,136.162
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,126.126
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,117.978
-uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2024,112.372
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2000,154.163
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2001,129.787
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2002,103.667
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2003,117.688
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2004,115.893
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2005,119.865
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2006,139.043
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2007,123.892
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2008,63.429
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2009,115.11
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2010,107.616
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2011,109.592
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2012,121.029
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2013,141.116
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2014,115.737
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,118.935
-uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,97.32
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2000,114.75
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2001,119.823
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2002,125.055
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2003,129.741
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2004,137.21
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2005,143.238
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2006,154.078
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2007,170.169
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2008,190.674
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2009,191.45
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2010,183.824
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2011,169.552
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2012,159.872
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2013,148.615
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2014,134.465
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2015,130.022
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2016,131.429
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2017,132.007
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2018,132.384
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2019,130.835
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2020,145.093
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2021,135.567
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,125.649
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,117.369
+uk,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2024,111.85
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2000,154.779
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2001,130.316
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2002,104.101
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2003,118.166
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2004,116.353
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2005,120.346
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2006,139.592
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2007,124.319
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2008,63.605
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2009,115.303
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2010,107.651
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2011,109.551
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2012,120.924
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2013,140.84
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2014,115.616
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,118.416
+uk,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,96.951
 uk,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2000,0.661
 uk,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2001,0.695
 uk,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2002,0.667
@@ -4139,110 +4157,110 @@ uk,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2021,2377.477
 uk,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2022,2249.649
 uk,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2023,2129.187
 uk,EG.USE.PCAP.KG.OE,Energy use per capita,energy,kg oil eq.,2024,2095.412
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2000,13.293
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2001,12.503
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2002,12.065
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2003,11.548
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2004,10.915
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2005,10.562
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2006,10.151
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2007,9.715
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2008,9.621
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2009,9.292
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2010,9.449
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,9.327
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,9.375
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,9.598
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,9.441
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,9.385
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,9.132
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,9.042
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,9.015
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,8.982
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,9.082
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,8.733
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,7.961
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,8.224
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,7.973
-uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,7.678
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,22.681
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,21.773
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,21.237
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2003,20.876
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2004,20.22
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2005,20.265
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2006,20.195
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2007,19.723
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2008,20.074
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2009,18.733
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2010,18.557
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,18.301
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,18.283
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,18.593
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,18.348
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,18.14
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,17.668
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,17.822
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,18.002
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,17.874
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,17.496
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,16.955
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,16.82
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,17.671
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,17.087
-uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,16.489
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2000,25.556
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,25.449
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,24.432
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2003,23.969
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2004,23.985
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2005,25.207
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2006,27.413
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2007,25.408
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2008,27.379
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2009,26.707
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2010,28.746
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2011,31.265
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2012,30.5
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2013,30.208
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2014,28.532
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2015,27.879
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2016,29.062
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2017,30.974
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,31.855
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,31.903
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,29.949
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,29.289
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,34.062
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,31.912
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,31.056
-uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,30.597
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2000,26.782
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2001,27.185
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2002,26.805
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2003,26.099
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2004,26.304
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2005,27.337
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2006,29.292
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2007,27.341
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2008,29.057
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2009,27.946
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2010,30.305
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,32.059
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,31.469
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,31.512
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,30.289
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,29.246
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,30.778
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,32.216
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,33.055
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,33.101
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,29.211
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,29.249
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,35.137
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,33.08
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,31.783
-uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,31.86
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2000,13.349
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2001,12.548
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2002,12.102
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2003,11.586
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2004,10.944
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2005,10.608
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2006,10.178
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2007,9.69
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2008,9.625
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2009,9.246
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2010,9.363
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,9.255
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,9.284
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,9.436
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,9.222
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,9.182
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,8.891
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,8.715
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,8.634
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,8.58
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,8.704
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,8.326
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,7.447
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,7.859
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,7.807
+uk,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,7.666
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,22.774
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,21.854
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,21.311
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2003,20.951
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2004,20.286
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2005,20.349
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2006,20.26
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2007,19.726
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2008,20.102
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2009,18.696
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2010,18.466
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,18.22
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,18.179
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,18.393
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,18.099
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,17.906
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,17.39
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,17.452
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,17.563
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,17.504
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,17.131
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,16.567
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,16.65
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,17.669
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,16.301
+uk,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,16.463
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2000,25.655
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,25.548
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,24.529
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2003,24.062
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2004,24.075
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2005,25.304
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2006,27.517
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2007,25.533
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2008,27.583
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2009,26.893
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2010,28.941
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2011,31.487
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2012,30.716
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2013,30.409
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2014,28.737
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2015,28.049
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2016,29.341
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2017,31.07
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,32.008
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,31.925
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,29.448
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,29.022
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,33.785
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,31.924
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,30.374
+uk,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,29.994
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2000,26.89
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2001,27.3
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2002,26.918
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2003,26.209
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2004,26.411
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2005,27.448
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2006,29.408
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2007,27.385
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2008,29.076
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2009,27.918
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2010,30.235
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,32.013
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,31.404
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,31.458
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,30.275
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,29.292
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,30.917
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,32.234
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,33.009
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,32.987
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,28.822
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,29.067
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,34.96
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,32.671
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,31.1
+uk,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,31.29
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2007,20.881
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2008,20.617
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2009,20.469
@@ -4258,9 +4276,10 @@ uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2018,22.33
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2019,23.094
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2020,23.007
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,23.865
-uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,27.424
+uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,27.16
 uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,28.892
-uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,29.233
+uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,30.863
+uk,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,35.312
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,283173000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,274676000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,281409000000
@@ -4284,9 +4303,9 @@ uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2019,460026000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2020,399529000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,472147000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,546151000000
-uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,525016000000
+uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,525015000000
 uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,524286000000
-uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,555829000000
+uk,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,554983000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,339643000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,340963000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,360333000000
@@ -4312,7 +4331,7 @@ uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,695115000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,823592000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,791544000000
 uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,820194000000
-uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,948641000000
+uk,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,948977000000
 uk,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,4.05
 uk,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,4.147
 uk,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,4.045
@@ -4570,7 +4589,8 @@ uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2020,117.305
 uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,117.887
 uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,119.834
 uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,122.782
-uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,121.643
+uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,122.887
+uk,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,123.243
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.09
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.558
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,2.278
@@ -4581,7 +4601,6 @@ uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2006,21.315
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2007,25.361
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2008,27.907
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2009,28.601
-uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2010,30.396
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2011,32.419
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2012,33.905
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2013,35.782
@@ -4596,57 +4615,57 @@ uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,41.113
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,41.287
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,41.437
 uk,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,42.165
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,5.592
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,5.478
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,5.692
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,5.606
 uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,5.203
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2003,6.062
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2004,6.608
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2005,5.891
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2006,6.193
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2007,6.049
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2008,6.399
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2009,6.582
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2010,7.196
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2011,7.169
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2012,7.26
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2013,7.346
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2014,7.53
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2015,7.905
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2016,7.778
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2017,7.893
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2018,7.901
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2019,7.742
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2020,9.421
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2021,8.957
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2022,8.656
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2023,8.913
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2024,9.267
-uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,9.143
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2000,222201543349.977
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2001,207074996401.324
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2002,216029676258.993
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2003,238032653061.224
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2004,265203222262.907
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2005,269465454545.455
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2006,276064397424.103
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,301606642657.063
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,283371323529.412
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,225747001090.513
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,235923783797.278
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,249547844141.957
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,254966855290.385
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,268450184378.507
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,291284137173.491
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,276428461923.508
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,247177263512.914
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,244063533969.927
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,261180357369.671
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,258282293697.537
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,247388595795.252
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,278975078473.836
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,253269524754.241
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,281323871481.498
-uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,294663475863.889
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2003,6.059
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2004,6.602
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2005,5.886
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2006,6.186
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2007,6.055
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2008,6.346
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2009,6.659
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2010,7.379
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2011,7.121
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2012,7.447
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2013,7.322
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2014,7.527
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2015,8.062
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2016,7.883
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2017,7.794
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2018,7.883
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2019,7.729
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2020,9.768
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2021,9.092
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2022,8.928
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2023,9.168
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2024,9.471
+uk,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,10.252
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2000,222260553790.286
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2001,206979991363.178
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2002,215782374100.719
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2003,237857959183.673
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2004,264853533504.211
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2005,269576363636.364
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2006,275712971481.141
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,299809923969.588
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,282683823529.412
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,224246767409.254
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,233691017857.028
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,247706913483.035
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,252715837553.815
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,264446498533.812
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,284838836785.355
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,270590823252.108
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,240743590448.047
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,235804874326.369
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,250881279040.898
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,247894839750.857
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,237866795756.015
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,267143948307.483
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,237796859338.77
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,270223103171.546
+uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,289852727072.301
 uk,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,307302176387.788
 uk,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,3.359
 uk,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,3.111
@@ -4741,7 +4760,7 @@ uk,SP.POP.TOTL,Population,other,people,2021,66978000
 uk,SP.POP.TOTL,Population,other,people,2022,67636000
 uk,SP.POP.TOTL,Population,other,people,2023,68526000
 uk,SP.POP.TOTL,Population,other,people,2024,69281000
-uk,SP.POP.TOTL,Population,other,people,2025,69487000
+uk,SP.POP.TOTL,Population,other,people,2025,69502000
 uk,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2000,79.824
 uk,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2001,79.984
 uk,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2002,80.115
@@ -5160,19 +5179,19 @@ germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2007,95.498
 germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2008,95.402
 germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2009,96.859
 germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2010,86.77
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2011,83.249
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2012,82.191
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2013,80.685
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2014,77.792
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2015,76.582
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2016,75.989
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2017,76.059
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2018,76.619
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2019,77.966
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2020,83.809
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2021,82.704
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,81.079
-germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,77.253
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2011,83.24
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2012,82.15
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2013,80.6
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2014,77.688
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2015,76.404
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2016,75.76
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2017,75.769
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2018,76.251
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2019,77.52
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2020,83.16
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2021,82.019
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2022,80.65
+germany,FS.AST.PRVT.GD.ZS,Private credit,finance,% GDP,2023,76.607
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2000,64.578
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2001,54.504
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2002,32.631
@@ -5184,21 +5203,21 @@ germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2007,60.424
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2008,29.163
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2009,37.152
 germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2010,41.237
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2011,30.979
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2012,41.327
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2013,50.856
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2014,43.849
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2015,50.095
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2016,48.52
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2017,60.08
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2018,43.28
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2019,52.986
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2020,57.952
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,57.472
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,44.981
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2023,47.741
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,43.628
-germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2025,57.388
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2011,30.975
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2012,41.306
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2013,50.803
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2014,43.79
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2015,49.979
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2016,48.374
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2017,59.851
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2018,43.072
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2019,52.683
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2020,57.503
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,56.996
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,44.743
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2023,47.342
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,43.052
+germany,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2025,56.631
 germany,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2000,1.083
 germany,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2001,1.117
 germany,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2002,1.058
@@ -5308,21 +5327,21 @@ germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2007,20.53
 germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2008,19.759
 germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2009,17.339
 germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2010,19.428
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,20.123
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,20.047
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,19.76
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,20.11
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,20.138
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,20.413
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,20.093
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,19.805
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,19.309
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,18.527
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,18.573
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,18.322
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,18.94
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,18.007
-germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,17.613
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2011,20.121
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2012,20.037
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2013,19.738
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2014,20.072
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2015,20.088
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2016,20.351
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2017,20.017
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2018,19.714
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2019,19.203
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,18.404
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,18.436
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,18.246
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,18.62
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,18.08
+germany,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,17.381
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,27.254
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,26.579
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,25.798
@@ -5334,21 +5353,21 @@ germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2007,26.46
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2008,26.043
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2009,23.838
 germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2010,26.037
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,26.28
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,26.545
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,25.878
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,25.986
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,25.874
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,26.173
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,25.975
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,25.851
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,25.542
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,25.235
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,25.157
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,25.56
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,26.796
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,25.623
-germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,25.159
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2011,26.277
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2012,26.531
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2013,25.849
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2014,25.936
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2015,25.809
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2016,26.093
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2017,25.877
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2018,25.732
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2019,25.401
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,25.068
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,24.972
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,25.019
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,26.583
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,25.811
+germany,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,24.827
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2000,29.681
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,30.56
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,31.19
@@ -5361,20 +5380,20 @@ germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2008,40.949
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2009,35.455
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2010,39.495
 germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2011,41.644
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2012,42.686
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2013,41.68
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2014,41.694
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2015,42.585
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2016,41.636
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2017,42.203
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,42.497
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,42.34
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,39.12
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,42.52
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,45.628
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,42.967
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,41.434
-germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,40.435
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2012,42.673
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2013,41.647
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2014,41.649
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2015,42.505
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2016,41.532
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2017,42.069
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,42.324
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,42.135
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,38.86
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,42.211
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,45.453
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,42.93
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,41.311
+germany,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,40.09
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2000,29.515
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2001,28.999
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2002,27.142
@@ -5386,21 +5405,21 @@ germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2007,34.247
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2008,35.164
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2009,30.685
 germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2010,34.39
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,36.789
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,36.646
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,35.906
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,35.155
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,35.171
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,34.37
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,35.252
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,36.628
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,36.733
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,33.814
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,37.4
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,43.157
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,38.995
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,37.657
-germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,38.078
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,36.793
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,36.639
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,35.886
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,35.135
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,35.133
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,34.349
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,35.26
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,36.648
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,36.754
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,33.851
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,37.405
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,43.402
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,39.279
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,37.738
+germany,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,37.876
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2007,15.462
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2008,15.076
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2009,16.794
@@ -5417,8 +5436,9 @@ germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2019,
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2020,15.503
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,15.385
 germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,17.498
-germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,17.919
-germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,17.977
+germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,17.77
+germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,17.954
+germany,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,18.811
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,551810000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,571645000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,615831000000
@@ -5442,9 +5462,9 @@ germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2019,1489412000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2020,1382533000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,1627375000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,1676472000000
-germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,1702278000000
+germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,1702218000000
 germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,1676408000000
-germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,1764188000000
+germany,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,1765025000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,497197000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,486119000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,490283000000
@@ -5468,9 +5488,9 @@ germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2019,1233978000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2020,1171782000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,1411439000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,1583619000000
-germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,1467598000000
+germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,1467668000000
 germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,1414153000000
-germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,1542796000000
+germany,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,1538191000000
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,8.633
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,8.777
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,8.417
@@ -5495,7 +5515,7 @@ germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2020,6.22
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2021,8.721
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2022,12.672
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2023,8.528
-germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2024,7.993
+germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2024,7.834
 germany,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2025,7.381
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2000,6.583
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2001,7.473
@@ -5521,7 +5541,7 @@ germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2020,8.551
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2021,7.768
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2022,7.403
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2023,8.385
-germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2024,9.16
+germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2024,9.148
 germany,TM.VAL.FOOD.ZS.UN,Food imports,trade,% merch. imports,2025,9.617
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2000,1.738
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2001,1.725
@@ -5547,7 +5567,7 @@ germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. impor
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2021,1.275
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2022,1.161
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2023,0.998
-germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2024,1.069
+germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2024,1.062
 germany,TM.VAL.AGRI.ZS.UN,Agricultural raw material imports,trade,% merch. imports,2025,1.05
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2000,3.519
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2001,3.524
@@ -5573,7 +5593,7 @@ germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2020,4.25
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2021,5.27
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2022,4.854
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2023,4.133
-germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2024,3.985
+germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2024,3.956
 germany,TM.VAL.MMTL.ZS.UN,Ores & metals imports,trade,% merch. imports,2025,4.229
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2000,67.399
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2001,73.997
@@ -5599,7 +5619,7 @@ germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2020,75.23
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2021,72.471
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2022,69.903
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2023,73.712
-germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2024,73.437
+germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2024,73.677
 germany,TM.VAL.MANF.ZS.UN,Manufactures imports,trade,% merch. imports,2025,74.35
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2000,1.411
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2001,1.447
@@ -5625,7 +5645,7 @@ germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2020,1.818
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2021,2.602
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2022,3.551
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2023,1.942
-germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2024,2.075
+germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2024,1.976
 germany,TX.VAL.FUEL.ZS.UN,Fuel exports,trade,% merch. exports,2025,1.865
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2000,83.611
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2001,86.583
@@ -5651,7 +5671,7 @@ germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2020,84.89
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2021,84.225
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2022,82.894
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2023,84.799
-germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2024,84.131
+germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2024,84.18
 germany,TX.VAL.MANF.ZS.UN,Manufactures exports,trade,% merch. exports,2025,83.343
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2000,4.164
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2001,4.565
@@ -5677,7 +5697,7 @@ germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2020,5.915
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2021,5.502
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2022,5.688
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2023,5.99
-germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2024,6.264
+germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2024,6.266
 germany,TX.VAL.FOOD.ZS.UN,Food exports,trade,% merch. exports,2025,6.591
 germany,IT.NET.USER.ZS,Internet users,it,% population,2000,30.216
 germany,IT.NET.USER.ZS,Internet users,it,% population,2001,31.651
@@ -5704,6 +5724,7 @@ germany,IT.NET.USER.ZS,Internet users,it,% population,2021,91.431
 germany,IT.NET.USER.ZS,Internet users,it,% population,2022,91.63
 germany,IT.NET.USER.ZS,Internet users,it,% population,2023,92.476
 germany,IT.NET.USER.ZS,Internet users,it,% population,2024,93.5
+germany,IT.NET.USER.ZS,Internet users,it,% population,2025,94.581
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2000,58.929
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2001,68.502
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2002,72.047
@@ -5729,6 +5750,7 @@ germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,127.125
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,124.158
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,124.663
 germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,129.151
+germany,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,126.554
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.324
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,2.563
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,3.905
@@ -5754,6 +5776,7 @@ germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,44.064
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,44.619
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,45.381
 germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,45.607
+germany,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,46.127
 germany,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,6.211
 germany,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,7.371
 germany,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,7.085
@@ -5791,20 +5814,20 @@ germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2007,715273045837.
 germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2008,752442910078.906
 germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2009,603141578344.14
 germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2010,673576752583.335
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,769414401692.609
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,720997706882.813
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,752269963536.473
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,797344914732.546
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,689745331150.39
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,721965379415.955
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,756559910375.295
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,803196685980.392
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,764634674431.371
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,730242522726.85
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,808884377244.173
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,769701681924.128
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,864093661090.211
-germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,843720987292.969
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2011,769424145379.379
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2012,720984858996.094
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2013,752232776231.375
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2014,796875953955.683
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2015,689613299116.406
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2016,721933279225.683
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2017,756579114955.295
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2018,803350210066.666
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2019,764793639811.763
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,731055766356.422
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,809638965562.002
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,770604144607.007
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,856649126590.211
+germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,858496563071.875
 germany,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,889626684095.685
 germany,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,6.887
 germany,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,7.233
@@ -5919,7 +5942,7 @@ germany,SP.POP.TOTL,Population,other,people,2021,83196078
 germany,SP.POP.TOTL,Population,other,people,2022,83177813
 germany,SP.POP.TOTL,Population,other,people,2023,83287273
 germany,SP.POP.TOTL,Population,other,people,2024,83516593
-germany,SP.POP.TOTL,Population,other,people,2025,83491249
+germany,SP.POP.TOTL,Population,other,people,2025,83522129
 germany,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2000,80.094
 germany,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2001,80.107
 germany,SP.URB.TOTL.IN.ZS,Urban population,other,% population,2002,80.121
@@ -6598,8 +6621,9 @@ japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2019,17
 japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2020,18.633
 japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,18.004
 japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,18.259
-japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,17.123
+japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,17.098
 japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,17.555
+japan,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,18.232
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,479249000000
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,403496000000
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,416726000000
@@ -6624,8 +6648,8 @@ japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2020,641319000000
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,756032000000
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,746824000000
 japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,717256000000
-japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,707009000000
-japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,738337000000
+japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,707006000000
+japan,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,738036000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,379511000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,349089000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,337194000000
@@ -6650,8 +6674,8 @@ japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2020,635460000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,768976000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,899941000000
 japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,787199000000
-japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,743498000000
-japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,755553000000
+japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,744548000000
+japan,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,757144000000
 japan,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,20.393
 japan,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,20.144
 japan,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,19.441
@@ -6909,6 +6933,7 @@ japan,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2020,154.432
 japan,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,159.516
 japan,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,168.603
 japan,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,178.432
+japan,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,190.186
 japan,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.673
 japan,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,3.014
 japan,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,7.371
@@ -7803,6 +7828,7 @@ brazil,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,9
 brazil,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,9.111
 brazil,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,9.849
 brazil,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,11.11
+brazil,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,11.215
 brazil,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,55119000000
 brazil,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,58287000000
 brazil,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,60439000000
@@ -8088,6 +8114,7 @@ brazil,IT.NET.USER.ZS,Internet users,it,% population,2021,80.69
 brazil,IT.NET.USER.ZS,Internet users,it,% population,2022,80.528
 brazil,IT.NET.USER.ZS,Internet users,it,% population,2023,84.151
 brazil,IT.NET.USER.ZS,Internet users,it,% population,2024,84.463
+brazil,IT.NET.USER.ZS,Internet users,it,% population,2025,84.923
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2000,13.325
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2001,16.305
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2002,19.541
@@ -8113,6 +8140,7 @@ brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,104.825
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,101.245
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,101.02
 brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,101.927
+brazil,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,101.709
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.057
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.188
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,0.41
@@ -8137,7 +8165,8 @@ brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2020,17.418
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,19.836
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,20.953
 brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,22.419
-brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,24.079
+brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,24.176
+brazil,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,25.471
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,0.417
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,3.047
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,1.92
@@ -8163,7 +8192,7 @@ brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2021,10.484
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2022,11.601
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2023,12.714
 brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2024,12.575
-brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,13.673
+brazil,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,13.721
 brazil,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2000,86090894068.786
 brazil,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2001,73299270311.266
 brazil,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2002,62995211656.907
@@ -8986,10 +9015,11 @@ indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,201
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2018,8.213
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2019,8.092
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2020,8.425
-indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,7.201
+indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,7.196
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,8.308
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,9.076
 indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,8.711
+indonesia,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,10.543
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,65403000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,57361000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,59166000000
@@ -9012,9 +9042,9 @@ indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2018,180124000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2019,167683000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2020,163306000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,231506000000
-indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,291979000000
-indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,258857000000
-indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,264706000000
+indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,291904000000
+indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,259528000000
+indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,266529000000
 indonesia,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,282909000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,43595000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,37534000000
@@ -9039,8 +9069,8 @@ indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2019,171276000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2020,141622000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,196190000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,237447000000
-indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,221886000000
-indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,233659000000
+indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,223107000000
+indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,235063000000
 indonesia,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,241857000000
 indonesia,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,18.261
 indonesia,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,17.987
@@ -9275,6 +9305,7 @@ indonesia,IT.NET.USER.ZS,Internet users,it,% population,2021,62.104
 indonesia,IT.NET.USER.ZS,Internet users,it,% population,2022,66.485
 indonesia,IT.NET.USER.ZS,Internet users,it,% population,2023,69.208
 indonesia,IT.NET.USER.ZS,Internet users,it,% population,2024,72.781
+indonesia,IT.NET.USER.ZS,Internet users,it,% population,2025,77.632
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2000,1.698
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2001,2.976
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2002,5.268
@@ -9300,6 +9331,7 @@ indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,132.199
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,122.873
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,125.238
 indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,122.515
+indonesia,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,112.984
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.002
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.007
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,0.017
@@ -9325,6 +9357,7 @@ indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,4.487
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,4.822
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,4.817
 indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,4.922
+indonesia,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,6.719
 indonesia,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2000,1.573
 indonesia,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2001,1.473
 indonesia,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2002,2.605
@@ -9376,7 +9409,7 @@ indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,22832489822
 indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,241872729218.742
 indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,255961883712.788
 indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,265073987434.714
-indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,275613348601.304
+indonesia,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,275613348597.625
 indonesia,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,21.002
 indonesia,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,21.933
 indonesia,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2002,19.426
@@ -10101,6 +10134,7 @@ nigeria,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,
 nigeria,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,2.385
 nigeria,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,3.53
 nigeria,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2024,2.712
+nigeria,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2025,2.188
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,20975000000
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,18045000000
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2002,17975000000
@@ -10126,7 +10160,7 @@ nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,46871000000
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,63075000000
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,55182000000
 nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,53320000000
-nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,55468000000
+nigeria,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,56001000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,8721000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,11586000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,7547000000
@@ -10152,7 +10186,7 @@ nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,51880000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,60351000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,49428000000
 nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,41263000000
-nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,41450000000
+nigeria,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,44391000000
 nigeria,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,1.732
 nigeria,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,2.141
 nigeria,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,1.306
@@ -10395,6 +10429,7 @@ nigeria,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,89.292
 nigeria,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,99.585
 nigeria,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,98.477
 nigeria,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,70.762
+nigeria,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,75.533
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2005,0.0
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2007,0.035
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2008,0.043
@@ -10413,6 +10448,7 @@ nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,0.03
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,0.043
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,0.051
 nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,0.079
+nigeria,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,0.191
 nigeria,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2005,1.128
 nigeria,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2006,1.024
 nigeria,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2007,1.855
@@ -10972,7 +11008,8 @@ uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2020,82.549
 uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2021,131.394
 uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2022,170.817
 uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2023,190.227
-uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,190.859
+uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2024,181.452
+uae,CM.MKT.LCAP.GD.ZS,Stock market cap,finance,% GDP,2025,180.898
 uae,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2000,3.672
 uae,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2001,3.672
 uae,PA.NUS.FCRF,Exchange rate,finance,LCU per US$,2002,3.672
@@ -11095,7 +11132,8 @@ uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2020,8.992
 uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2021,8.772
 uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2022,8.544
 uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2023,9.459
-uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,9.374
+uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2024,9.385
+uae,NV.IND.MANF.ZS,Manufacturing value added,manufacturing,% GDP,2025,9.228
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2000,52.489
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2001,49.676
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2002,47.546
@@ -11120,7 +11158,8 @@ uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2020,40.322
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2021,45.381
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2022,49.333
 uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2023,45.401
-uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,44.329
+uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2024,42.908
+uae,NV.IND.TOTL.ZS,Industry value added,manufacturing,% GDP,2025,40.934
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2001,49.159
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2002,49.503
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2003,55.923
@@ -11140,10 +11179,12 @@ uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2016,94.475
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2017,94.737
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2018,90.843
 uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2019,93.302
-uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,98.072
-uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,100.643
-uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,102.052
-uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,106.846
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2020,104.735
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2021,108.333
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2022,113.159
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2023,111.01
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2024,111.522
+uae,NE.EXP.GNFS.ZS,Exports,trade,% GDP,2025,122.438
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2001,40.705
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2002,43.568
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2003,46.377
@@ -11153,20 +11194,22 @@ uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2006,50.843
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2007,64.414
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2008,69.646
 uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2009,73.809
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2010,58.04
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,58.548
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,61.037
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,61.643
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,64.742
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,70.424
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,70.92
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,70.739
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,63.904
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,70.52
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,83.219
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,82.267
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,83.69
-uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,92.199
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2010,68.332
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2011,67.898
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2012,70.833
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2013,71.551
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2014,75.139
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2015,80.054
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2016,81.321
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2017,78.874
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2018,69.84
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2019,74.097
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2020,76.629
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2021,75.842
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2022,77.215
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2023,88.807
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2024,88.965
+uae,NE.IMP.GNFS.ZS,Imports,trade,% GDP,2025,102.059
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2008,3.307
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2012,3.767
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2013,3.607
@@ -11178,7 +11221,7 @@ uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2018,2.90
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2019,2.999
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2020,5.377
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2021,8.958
-uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,9.288
+uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2022,9.285
 uae,TX.VAL.TECH.MF.ZS,High-tech exports,manufacturing,% manuf. exports,2023,8.96
 uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2000,49835000000
 uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2001,48414000000
@@ -11204,8 +11247,8 @@ uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2020,335297000000
 uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2021,425160000000
 uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2022,515621000000
 uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2023,570245000000
-uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,605580000000
-uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,706671000000
+uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2024,636836000000
+uae,TX.VAL.MRCH.CD.WT,Merchandise exports,trade,US$,2025,725201000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2000,35009000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2001,37293000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2002,42652000000
@@ -11230,8 +11273,8 @@ uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2020,246961000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2021,347529000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2022,420493000000
 uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2023,470536000000
-uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,544100000000
-uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,618875000000
+uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2024,524009000000
+uae,TM.VAL.MRCH.CD.WT,Merchandise imports,trade,US$,2025,611243000000
 uae,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2000,0.76
 uae,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2001,0.713
 uae,TM.VAL.FUEL.ZS.UN,Fuel imports,trade,% merch. imports,2002,0.516
@@ -11449,6 +11492,7 @@ uae,IT.NET.USER.ZS,Internet users,it,% population,2021,100
 uae,IT.NET.USER.ZS,Internet users,it,% population,2022,100
 uae,IT.NET.USER.ZS,Internet users,it,% population,2023,100
 uae,IT.NET.USER.ZS,Internet users,it,% population,2024,100
+uae,IT.NET.USER.ZS,Internet users,it,% population,2025,100
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2000,40.878
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2001,51.276
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2002,61.364
@@ -11474,6 +11518,7 @@ uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2021,186.301
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2022,195.625
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2023,199.424
 uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2024,203.206
+uae,IT.CEL.SETS.P2,Mobile subscriptions,it,per 100 people,2025,214.004
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2000,0.056
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2001,0.225
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2002,0.42
@@ -11499,6 +11544,7 @@ uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2021,36.501
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2022,36.849
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2023,37.097
 uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2024,40.84
+uae,IT.NET.BBND.P2,Fixed broadband,it,per 100 people,2025,43.071
 uae,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2023,4.874
 uae,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2024,4.586
 uae,BX.GSR.CCIS.ZS,ICT service exports,it,% service exports,2025,4.277
@@ -11526,7 +11572,8 @@ uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2020,32116250206.613
 uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2021,37058003971.517
 uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2022,43696160850.524
 uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2023,49432722603.989
-uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,51773020762.112
+uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2024,54525753310.056
+uae,NV.IND.MANF.CD,Manufacturing output,manufacturing,US$,2025,56699044784.659
 uae,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2000,0
 uae,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2001,0
 uae,EG.ELC.RNEW.ZS,Renewable electricity,energy,% electricity output,2002,0
